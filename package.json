@@ -22,7 +22,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^11.18.2",
-    "next": "15.0.2",
+    "next": "15.0.7",
     "next-auth": "5.0.0-beta.25",
     "next-themes": "^0.3.0",
     "react": "19.0.0-rc-603e6108-20241029",
